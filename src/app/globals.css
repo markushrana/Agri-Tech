@@ -1,0 +1,56 @@
+@import "tailwindcss";
+
+:root {
+  --background: hsl(0, 0%, 98%);
+  --foreground: hsl(200, 10%, 10%);
+  --primary: hsl(142, 60%, 30%);
+  --primary-foreground: hsl(0, 0%, 100%);
+  --secondary: hsl(45, 90%, 50%);
+  --secondary-foreground: hsl(0, 0%, 10%);
+  --accent: hsl(142, 40%, 92%);
+  --accent-foreground: hsl(142, 60%, 20%);
+  --card: hsl(0, 0%, 100%);
+  --card-foreground: hsl(200, 10%, 10%);
+  --border: hsl(200, 10%, 90%);
+  --radius: 0.75rem;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-border: var(--border);
+  --radius-xl: var(--radius);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  -webkit-font-smoothing: antialiased;
+}
+
+.glass {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.gradient-bg {
+  background: linear-gradient(135deg, hsl(142, 60%, 30%) 0%, hsl(142, 40%, 15%) 100%);
+}
+
+.animate-pulse-slow {
+  animation: pulse 4s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: .8; }
+}
